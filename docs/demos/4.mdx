@@ -1,0 +1,9 @@
+---
+title: "Colored Voronoi"
+---
+import {Pseudo2DCanvas} from "../../components/pseudo-2d-canvas/pseudo-2d-canvas";
+import fragmentShader from "../../shaders/colored-voronoi-fragment.glsl";
+
+Voronoi noise with rg/xy closest point vector component instead of distance field.
+
+<Pseudo2DCanvas fragmentShader={fragmentShader} />
