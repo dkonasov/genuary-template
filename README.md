@@ -1,4 +1,6 @@
-# Rspress website
+# Genuary template
+
+Template for Genuary challenge, powered by RSPress.
 
 ## Setup
 
